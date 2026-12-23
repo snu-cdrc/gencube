@@ -250,6 +250,7 @@
         "filetype_bam_header",
         "filetype_basemodification",
         "filetype_complete_genomics",
+        "filetype_completegenomics_native",
         "filetype_covid19_variation_vcf",
         "filetype_crai",
         "filetype_cram",
@@ -323,6 +324,7 @@
         "instrument_dnbseq_t1",
         "instrument_dnbseq_t10x4",
         "instrument_dnbseq_t10x4rs",
+        "instrument_dnbseq_t20x2",
         "instrument_dnbseq_t7",
         "instrument_element_aviti",
         "instrument_element_aviti24",
@@ -427,8 +429,6 @@
         "library_selection_repeat_fractionation",
         "library_selection_restriction_digest",
         "library_selection_rt_pcr",
-        "library_selection_size_fractionation",
-        "library_selection_unspecified",
-        "location_gs_us"
+        "library_selection_size_fractionation"
     ]
 }
