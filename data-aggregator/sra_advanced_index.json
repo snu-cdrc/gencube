@@ -41,6 +41,7 @@
         "nome_seq",
         "other",
         "poolclone",
+        "pro_seq",
         "rad_seq",
         "ribo_seq",
         "rip_seq",
@@ -329,6 +330,7 @@
         "instrument_element_aviti",
         "instrument_element_aviti24",
         "instrument_fastaseq_300",
+        "instrument_fastaseq_s",
         "instrument_g_seq500",
         "instrument_g4",
         "instrument_genexus",
@@ -428,7 +430,6 @@
         "library_selection_reduced_representation",
         "library_selection_repeat_fractionation",
         "library_selection_restriction_digest",
-        "library_selection_rt_pcr",
-        "library_selection_size_fractionation"
+        "library_selection_rt_pcr"
     ]
 }
